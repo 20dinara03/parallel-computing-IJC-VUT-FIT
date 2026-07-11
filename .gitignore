@@ -15,3 +15,14 @@ Library/
 Temp/
 Logs/
 service-account-key.json
+
+cmake-build-debug/
+build_advisor/
+build_vtune/
+avs-proj01/
+avs-proj02/
+node_modules/
+build/
+zkouska/
+priprava/
+*.opt.yaml
