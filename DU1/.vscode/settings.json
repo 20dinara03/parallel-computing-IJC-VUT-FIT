@@ -1,0 +1,6 @@
+{
+    "files.associations": {
+        "eratosthenes.h": "c",
+        "bitset.h": "c"
+    }
+}
